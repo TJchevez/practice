@@ -1,7 +1,7 @@
 const commands = ["share", "share", "share", "refill"];
 
 function thanksgivingDinner(commands) {
-  let plate = 10;
+  let plate = 80;
   for (let i = 0; i < commands.length; ++i) {
     const currentCommand = commands[i];
  
